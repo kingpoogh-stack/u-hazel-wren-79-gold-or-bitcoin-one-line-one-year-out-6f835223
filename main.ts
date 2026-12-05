@@ -6,5 +6,5 @@ if (!fs.existsSync(outputDir)) {
   fs.mkdirSync(outputDir, { recursive: true });
 }
 
-const line = 'Bitcoin wins: post-halving supply cuts and ETF inflows absorb high volatility, outperforming record gold pressured by elevated real yields.';
+const line = 'Bitcoin wins: post-halving supply cuts and ETF inflows weather steep drawdowns, outperforming record gold constrained by high real yields.';
 fs.writeFileSync(path.join(outputDir, 'entry.txt'), line, 'utf-8');
